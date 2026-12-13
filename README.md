@@ -1,12 +1,9 @@
-<!-- Editorial masthead adapting to GitHub light (paper/ink) and dark (#0D0D0E/burgundy) themes -->
+<!-- Local SVG masthead adapting to GitHub light and dark themes -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=rect&color=0:0D0D0E,68:2D132C,100:801336&height=140&section=header&text=Za%C3%BA%20J%C3%BAlio&fontSize=42&fontColor=F9F8F6&fontAlignY=42&desc=Full%20Stack%20Developer%20%C2%B7%20Tech%20Lead%20%C2%B7%20Systems%20Engineer&descAlignY=68&descSize=15" />
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=rect&color=F9F8F6&height=140&section=header&text=Za%C3%BA%20J%C3%BAlio&fontSize=42&fontColor=141414&fontAlignY=42&desc=Full%20Stack%20Developer%20%C2%B7%20Tech%20Lead%20%C2%B7%20Systems%20Engineer&descAlignY=68&descSize=15" />
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D0D0E,68:2D132C,100:801336&height=140&section=header&text=Za%C3%BA%20J%C3%BAlio&fontSize=42&fontColor=F9F8F6&fontAlignY=42&desc=Full%20Stack%20Developer%20%C2%B7%20Tech%20Lead%20%C2%B7%20Systems%20Engineer&descAlignY=68&descSize=15" alt="Zaú Júlio — Full Stack Developer, Tech Lead, Systems Engineer" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
+  <img width="100%" src="./assets/header-dark.svg" alt="Zaú Júlio — Full Stack Developer, Tech Lead, Systems Engineer" />
 </picture>
-
-<!-- Brand crimson hairline rule -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:2D132C,50:A30000,100:EE4540&height=4" alt="" />
 
 <div align="center">
 
@@ -52,9 +49,9 @@ In the open, I build tools that respect the machine they run on — native deskt
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=ZauJulio&show_icons=true&bg_color=0D0D0E&title_color=F47370&text_color=F5F5F4&icon_color=EE4540&border_color=262626&border_radius=4&include_all_commits=true&count_private=true" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=ZauJulio&show_icons=true&bg_color=F9F8F6&title_color=A30000&text_color=141414&icon_color=C60000&border_color=E5E2DC&border_radius=4&include_all_commits=true&count_private=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ZauJulio&show_icons=true&bg_color=0D0D0E&title_color=F47370&text_color=F5F5F4&icon_color=EE4540&border_color=262626&border_radius=4&include_all_commits=true&count_private=true" alt="GitHub stats" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=ZauJulio&show_icons=true&bg_color=0D0D0E&title_color=F47370&text_color=F5F5F4&icon_color=EE4540&border_color=262626&border_radius=4" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=ZauJulio&show_icons=true&bg_color=F9F8F6&title_color=A30000&text_color=141414&icon_color=C60000&border_color=E5E2DC&border_radius=4" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ZauJulio&show_icons=true&bg_color=0D0D0E&title_color=F47370&text_color=F5F5F4&icon_color=EE4540&border_color=262626&border_radius=4" alt="GitHub stats" />
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=ZauJulio&layout=compact&bg_color=0D0D0E&title_color=F47370&text_color=F5F5F4&border_color=262626&border_radius=4&langs_count=8" />
@@ -73,16 +70,4 @@ Long-form technical writing and notes live in the digital garden at **[zaujulio.
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:C72C41,55:801336,100:2D132C&height=6&section=footer" alt="" />
-
-<!--
-Palette (zaujulio.com):
-  Light: paper #F9F8F6 · ink #141414 · border #E5E2DC · crimson #A30000 / #C60000
-  Dark:  bg #0D0D0E · text #F5F5F4 · border #262626 · accent #EE4540 / #F47370
-  Brand: #2D132C -> #801336 -> #C72C41 -> #EE4540 -> #F47370
-
-Optional extra badges (uncomment as needed):
-<a href="https://x.com/zaujulio_dev"><img src="https://img.shields.io/badge/X_%40zaujulio__dev-141414?style=flat-square&logo=x&logoColor=F9F8F6" alt="X @zaujulio_dev" /></a>
-<a href="https://instagram.com/zaujulio"><img src="https://img.shields.io/badge/Instagram_%40zaujulio-801336?style=flat-square&logo=instagram&logoColor=F9F8F6" alt="Instagram @zaujulio" /></a>
-<img src="https://img.shields.io/badge/Open_to_collaborate-A30000?style=flat-square" alt="Open to collaborate" />
--->
+<img width="100%" src="./assets/footer-bar.svg" alt="" />

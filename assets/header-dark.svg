@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 148" width="880" height="148" role="img" aria-label="Zaú Júlio — Full Stack Developer, Tech Lead, Systems Engineer">
+  <defs>
+    <linearGradient id="bg-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D0D0E"/>
+      <stop offset="65%" stop-color="#1E0E1D"/>
+      <stop offset="100%" stop-color="#4A0E23"/>
+    </linearGradient>
+    <linearGradient id="accent-bar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2D132C"/>
+      <stop offset="50%" stop-color="#A30000"/>
+      <stop offset="100%" stop-color="#EE4540"/>
+    </linearGradient>
+  </defs>
+  <rect width="880" height="148" rx="4" fill="url(#bg-dark)"/>
+  <rect x="0.5" y="0.5" width="879" height="147" rx="4" fill="none" stroke="#262626"/>
+  <text x="440" y="68" text-anchor="middle" fill="#F9F8F6" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="40" font-weight="700" letter-spacing="-0.5">Zaú Júlio</text>
+  <text x="440" y="102" text-anchor="middle" fill="#D6D3D1" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" letter-spacing="0.4">Full Stack Developer · Tech Lead · Systems Engineer</text>
+  <rect y="144" width="880" height="4" fill="url(#accent-bar)"/>
+</svg>
